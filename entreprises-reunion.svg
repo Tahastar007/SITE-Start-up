@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Équipe préparant un dossier d’entreprise</title>
+  <desc id="desc">Illustration d’une équipe autour d’une table, examinant des documents et des graphiques.</desc>
+  <rect width="960" height="640" fill="#edf1ea"/>
+  <path d="M0 470h960v170H0z" fill="#d7e2da"/>
+  <rect x="95" y="95" width="770" height="310" rx="12" fill="#fff" stroke="#b8c8c0" stroke-width="8"/>
+  <rect x="130" y="130" width="340" height="220" rx="6" fill="#12343b"/>
+  <path d="M170 306l68-65 56 30 86-101" fill="none" stroke="#dda85a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="238" cy="241" r="10" fill="#fff"/><circle cx="294" cy="271" r="10" fill="#fff"/><circle cx="380" cy="170" r="10" fill="#fff"/>
+  <rect x="510" y="140" width="310" height="22" rx="11" fill="#d8e2dc"/>
+  <rect x="510" y="187" width="260" height="14" rx="7" fill="#b9c9c1"/>
+  <rect x="510" y="219" width="285" height="14" rx="7" fill="#b9c9c1"/>
+  <rect x="510" y="251" width="205" height="14" rx="7" fill="#b9c9c1"/>
+  <rect x="510" y="292" width="130" height="44" rx="5" fill="#dda85a"/>
+  <path d="M165 475h630l-55 34H220z" fill="#9aaba3"/>
+  <circle cx="250" cy="420" r="42" fill="#dda85a"/><path d="M176 554q10-100 74-100t74 100" fill="#1c4a52"/>
+  <circle cx="480" cy="410" r="45" fill="#b98258"/><path d="M397 555q12-110 83-110t83 110" fill="#12343b"/>
+  <circle cx="705" cy="420" r="42" fill="#d7a985"/><path d="M631 554q10-100 74-100t74 100" fill="#557968"/>
+  <rect x="367" y="510" width="205" height="16" rx="8" fill="#f6f3ea"/>
+</svg>

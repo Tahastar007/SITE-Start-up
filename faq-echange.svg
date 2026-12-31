@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Questions et réponses</title>
+  <desc id="desc">Deux personnes échangent autour d’une fiche de questions.</desc>
+  <rect width="640" height="420" rx="18" fill="#f6f3ea"/>
+  <rect x="245" y="72" width="178" height="210" rx="12" fill="#fff" stroke="#b9c9c1" stroke-width="7"/>
+  <circle cx="334" cy="124" r="26" fill="#f4dfbd"/>
+  <path d="M300 181h68m-68 24h96m-96 24h78" stroke="#1c4a52" stroke-width="9" stroke-linecap="round"/>
+  <path d="M85 157h119a18 18 0 0 1 18 18v57a18 18 0 0 1-18 18h-64l-34 28v-28H85a18 18 0 0 1-18-18v-57a18 18 0 0 1 18-18Z" fill="#12343b"/>
+  <text x="145" y="216" text-anchor="middle" fill="#f4dfbd" font-family="Arial,sans-serif" font-size="44" font-weight="700">?</text>
+  <circle cx="178" cy="328" r="36" fill="#dda85a"/><path d="M116 409q7-65 62-65t62 65" fill="#1c4a52"/>
+  <circle cx="467" cy="328" r="36" fill="#c98d68"/><path d="M405 409q7-65 62-65t62 65" fill="#557968"/>
+  <path d="M400 143h90a17 17 0 0 1 17 17v25a17 17 0 0 1-17 17h-46l-25 20v-20h-19a17 17 0 0 1-17-17v-25a17 17 0 0 1 17-17Z" fill="#dda85a"/>
+  <path d="M429 172h34" stroke="#12343b" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 340">
+  <rect width="620" height="340" rx="8" fill="#dfe7dc"/>
+  <path d="M92 175h436" stroke="#91aaa0" stroke-width="3" stroke-dasharray="7 10"/>
+  <g fill="#12343b">
+    <circle cx="118" cy="170" r="56"/><circle cx="310" cy="170" r="56"/><circle cx="502" cy="170" r="56"/>
+  </g>
+  <g fill="none" stroke="#dda85a" stroke-width="4">
+    <circle cx="118" cy="170" r="35"/><path d="M118 137v66m-33-33h66"/>
+    <rect x="285" y="134" width="50" height="72" rx="3"/><path d="M296 151h28m-28 16h28m-28 16h20"/>
+    <circle cx="487" cy="170" r="22"/><circle cx="517" cy="170" r="22"/><path d="M509 170h-14"/>
+  </g>
+  <g fill="#f6f3ea" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <text x="118" y="263">DIAGNOSTIQUER</text><text x="310" y="263">STRUCTURER</text><text x="502" y="263">CONNECTER</text>
+  </g>
+</svg>

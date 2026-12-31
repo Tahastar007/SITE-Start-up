@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Message de contact</title>
+  <desc id="desc">Enveloppe ouverte accompagnée d’une bulle de conversation.</desc>
+  <rect width="640" height="420" rx="18" fill="#edf1ea"/>
+  <circle cx="490" cy="104" r="58" fill="#f4dfbd"/>
+  <path d="M115 158h370a24 24 0 0 1 24 24v166a24 24 0 0 1-24 24H115a24 24 0 0 1-24-24V182a24 24 0 0 1 24-24Z" fill="#fff" stroke="#12343b" stroke-width="10"/>
+  <path d="m98 180 202 151 206-151" fill="none" stroke="#1c4a52" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M168 221 300 322l135-101" fill="none" stroke="#dda85a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M382 70h133a20 20 0 0 1 20 20v65a20 20 0 0 1-20 20h-72l-36 31v-31h-25a20 20 0 0 1-20-20V90a20 20 0 0 1 20-20Z" fill="#12343b"/>
+  <circle cx="419" cy="122" r="7" fill="#f4dfbd"/><circle cx="448" cy="122" r="7" fill="#f4dfbd"/><circle cx="477" cy="122" r="7" fill="#f4dfbd"/>
+</svg>
