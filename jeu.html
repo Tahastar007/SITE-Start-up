@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12343b">
+  <meta name="description" content="Exercez-vous à repérer les forces et les faiblesses de dossiers fictifs de levée de fonds.">
+  <title>Jeu des dossiers fictifs — GUEZ CONSULTING</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/assistant.js" defer></script>
+  <script src="js/jeu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="GUEZ CONSULTING, accueil"><img class="brand-symbol" src="images/gz-logo.svg" alt="" width="34" height="34"><span>GUEZ CONSULTING</span></a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="entreprises.html">Entreprises</a><a href="particuliers.html">Particuliers</a><a href="services.html">Services</a><a href="index.html#experience3d">Pont 3D</a><a href="jeu.html" aria-current="page">Jeu</a><a href="data-room.html">Data room</a><a href="faq.html">FAQ</a><a href="contact.html#demande" class="button">Demander un diagnostic <span class="button-arrow" aria-hidden="true">↗</span></a></nav>
+  </div></header>
+  <main id="main">
+    <section class="section game-intro">
+      <div class="container visual-grid">
+        <div>
+          <p class="eyebrow">Exercice de préparation</p>
+          <h1>Trois dossiers fictifs. À vous de juger.</h1>
+          <p class="muted-copy">Choisissez d’abord le dossier que vous financeriez. Vous verrez ensuite un retour argumenté sur les trois cas fictifs.</p>
+        </div>
+        <img class="visual-image" src="images/jeu-equipe.jpg" alt="Équipe travaillant ensemble autour d’ordinateurs, photo illustrative d’un examen de dossiers." width="960" height="720" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="case-grid" aria-label="Choisir le dossier que vous financeriez">
+          <button class="case-card" type="button" data-case="reemploi" aria-pressed="false" aria-controls="case-details">
+            <span class="case-fictional">Cas fictif 01</span>
+            <strong>Seconde Trame</strong>
+            <span>Une entreprise qui transforme des textiles invendus en matériaux pour l’aménagement intérieur.</span>
+          </button>
+          <button class="case-card" type="button" data-case="eau" aria-pressed="false" aria-controls="case-details">
+            <span class="case-fictional">Cas fictif 02</span>
+            <strong>Claircourant</strong>
+            <span>Une jeune pousse qui aide les sites professionnels à mieux suivre leur consommation d’eau.</span>
+          </button>
+          <button class="case-card" type="button" data-case="mobilier" aria-pressed="false" aria-controls="case-details">
+            <span class="case-fictional">Cas fictif 03</span>
+            <strong>Atelier Modul</strong>
+            <span>Un fabricant de mobilier modulaire conçu pour les petits espaces de travail.</span>
+          </button>
+        </div>
+        <p class="case-status" id="case-status" aria-live="polite">Choisissez d’abord le dossier que vous financeriez. Vous découvrirez ensuite un retour argumenté sur les trois cas.</p>
+        <section class="case-detail" id="case-details" aria-labelledby="case-results-title" tabindex="-1" hidden>
+          <h2 id="case-results-title">Retour argumenté sur les trois dossiers</h2>
+          <p id="case-summary"></p>
+          <div class="case-results" id="case-results"></div>
+        </section>
+      </div>
+    </section>
+    <section class="end-cta">
+      <div class="container end-cta-inner"><h2>Vous souhaitez examiner votre propre projet ?</h2><a class="button" href="contact.html#demande">Demander un diagnostic <span class="button-arrow" aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner">
+    <a class="brand" href="index.html">GUEZ CONSULTING</a><nav class="footer-nav" aria-label="Navigation de pied de page"><a href="index.html">Accueil</a><a href="entreprises.html">Entreprises</a><a href="particuliers.html">Particuliers</a><a href="services.html">Services</a><a href="index.html#experience3d">Pont 3D</a><a href="jeu.html">Jeu</a><a href="data-room.html">Data room</a><a href="faq.html">FAQ</a><a href="contact.html#demande">Contact</a></nav><span>© <span id="year"></span> GUEZ CONSULTING</span>
+    <details class="legal-details"><summary>Mentions légales</summary><p>GUEZ CONSULTING est un projet étudiant fictif de conseil en préparation de dossiers de levée de fonds. Le contenu est informatif et ne constitue ni une garantie de financement ni une recommandation personnalisée. Responsables : Mohammed Taha GUEZRI. Hébergeur : &lt;mon hébergeur&gt;. Sources et licences des photos : &lt;sources réelles&gt;.</p></details>
+  </div></footer>
+  <button class="faq-assistant-launch" id="faq-assistant-launch" type="button" aria-expanded="false" aria-controls="faq-assistant">Une question ?</button>
+  <section class="faq-assistant" id="faq-assistant" role="dialog" aria-modal="false" aria-labelledby="assistant-title" hidden>
+    <header class="assistant-header"><h2 id="assistant-title">Assistant GUEZ CONSULTING</h2><button class="assistant-close" type="button" aria-label="Fermer la discussion">×</button></header>
+    <div class="assistant-suggestions" aria-label="Questions suggérées"><button type="button" data-question="Quels services proposez-vous ?">Services</button><button type="button" data-question="Quels documents préparer ?">Documents</button><button type="button" data-question="Quels sont les tarifs ?">Tarifs</button><button type="button" data-question="Comment vous contacter ?">Contact</button></div>
+    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions"><p class="assistant-message">Bonjour ! Choisissez une question ou écrivez la vôtre.</p></div>
+    <form class="assistant-form"><label class="skip-link" for="assistant-input">Votre question</label><input id="assistant-input" type="text" placeholder="Écrivez votre question…" autocomplete="off" required><button type="submit">Envoyer</button></form>
+  </section>
+</body>
+</html>
