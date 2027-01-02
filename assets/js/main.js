@@ -1,4 +1,4 @@
-// Menu commun, date de pied de page, animation de méthode et préparation des demandes par e-mail.
+﻿// Menu commun, date de pied de page, animation de méthode et préparation des demandes par e-mail.
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNav = document.querySelector("#main-nav");
 
@@ -86,3 +86,4 @@ document.querySelectorAll("[data-diagnostic-form]").forEach(form => {
     window.location.href = mailtoUrl;
   });
 });
+

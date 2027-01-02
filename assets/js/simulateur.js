@@ -1,4 +1,4 @@
-const simulationForm = document.querySelector("#investment-form");
+﻿const simulationForm = document.querySelector("#investment-form");
 
 if (simulationForm) {
   const marketSelect = document.querySelector("#simulation-market");
@@ -179,3 +179,4 @@ if (simulationForm) {
 
   showCurrency();
 }
+

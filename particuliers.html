@@ -3,49 +3,118 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#12343b">
+  <meta name="theme-color" content="#0f2e34">
   <meta name="description" content="Un simulateur pédagogique pour explorer un budget et des versements mensuels hypothétiques.">
   <title>Investisseurs particuliers — GUEZ CONSULTING</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
-  <script src="simulateur.js" defer></script>
-  <script src="assistant.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/simulateur.js" defer></script>
+  <script src="assets/js/assistant.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
-  <header class="site-header"><div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="GUEZ CONSULTING, accueil"><img class="brand-symbol" src="gz-logo.svg" alt="" width="34" height="34"><span>GUEZ CONSULTING</span></a>
-    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
-    <nav class="nav" id="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="entreprises.html">Entreprises</a><a href="particuliers.html" aria-current="page">Particuliers</a><a href="services.html">Services</a><a href="index.html#experience3d">Pont 3D</a><a href="jeu.html">Jeu</a><a href="data-room.html">Data room</a><a href="faq.html">FAQ</a><a href="contact.html#demande" class="button">Demander un diagnostic <span class="button-arrow" aria-hidden="true">↗</span></a></nav>
-  </div></header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="GUEZ CONSULTING, accueil"><img class="brand-symbol" src="assets/images/gz-logo.svg" alt="" width="30" height="30"><span>GUEZ CONSULTING</span></a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav class="nav" id="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="entreprises.html">Entreprises</a>
+        <a href="particuliers.html" aria-current="page">Particuliers</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#experience3d">Pont 3D</a>
+        <a href="jeu.html">Jeu</a>
+        <a href="data-room.html">Data room</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html#demande" class="button">Contact</a>
+      </nav>
+    </div>
+  </header>
+
   <main id="main">
     <section class="section investor-intro">
       <div class="container visual-grid">
-        <div><p class="eyebrow">Parcours investisseurs particuliers</p><h1>Explorez un scénario à partir de votre budget.</h1><p class="muted-copy">Ce simulateur pédagogique vous aide à visualiser des versements mensuels selon des hypothèses que vous saisissez vous-même. Il ne prédit pas les marchés et ne constitue pas un conseil financier.</p><a class="button" href="#simulateur">Accéder au simulateur <span class="button-arrow" aria-hidden="true">↓</span></a></div>
-        <img class="visual-image" src="particuliers-budget.svg" alt="Illustration d’un tableau de budget avec revenus, dépenses et un graphique sans données chiffrées." width="960" height="640" loading="lazy" decoding="async">
+        <div>
+          <p class="eyebrow">Parcours investisseurs particuliers</p>
+          <h1>Explorez un scénario à partir de votre budget.</h1>
+          <p class="muted-copy">Ce simulateur pédagogique vous aide à visualiser des versements mensuels selon des hypothèses que vous saisissez vous-même. Il ne prédit pas les marchés et ne constitue pas un conseil financier.</p>
+          <div class="hero-actions">
+            <a class="button" href="#simulateur">Accéder au simulateur <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg></a>
+          </div>
+        </div>
+        <figure class="visual-frame">
+          <img class="visual-image" src="assets/images/particuliers-budget.svg" alt="Illustration d’un tableau de budget avec revenus, dépenses et un graphique sans données chiffrées." width="960" height="640" loading="lazy" decoding="async">
+        </figure>
       </div>
     </section>
+
     <section class="section example-cases individual-examples">
       <div class="container">
-        <div class="section-head"><div><p class="eyebrow">Exemples pédagogiques</p><h2>Des budgets fictifs, sans rendement promis.</h2></div><p>Ces profils servent à montrer comment le simulateur distingue revenu, dépenses et versement envisagé. Ils ne sont ni des clients réels ni des recommandations d’investissement.</p></div>
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Exemples pédagogiques</p>
+            <h2>Des budgets fictifs, sans rendement promis.</h2>
+          </div>
+          <p>Ces profils servent à montrer comment le simulateur distingue revenu, dépenses et versement envisagé. Ils ne sont ni des clients réels ni des recommandations d’investissement.</p>
+        </div>
         <div class="example-case-grid">
-          <article class="example-case"><span class="case-fictional">Profil fictif · A</span><h3>Budget prudent</h3><dl class="example-facts"><dt>Revenu mensuel fictif</dt><dd>8 000 DH</dd><dt>Dépenses prévues</dt><dd>6 500 DH</dd><dt>Versement hypothétique</dt><dd>500 DH / mois</dd><dt>Solde non affecté</dt><dd>1 000 DH</dd></dl><p>Le montant laissé disponible n’est pas investi dans cet exemple.</p></article>
-          <article class="example-case"><span class="case-fictional">Profil fictif · B</span><h3>Budget équilibré</h3><dl class="example-facts"><dt>Revenu mensuel fictif</dt><dd>10 000 DH</dd><dt>Dépenses prévues</dt><dd>6 000 DH</dd><dt>Versement hypothétique</dt><dd>1 000 DH / mois</dd><dt>Solde non affecté</dt><dd>3 000 DH</dd></dl><p>Les montants sont des entrées fictives, sans hypothèse de performance.</p></article>
-          <article class="example-case"><span class="case-fictional">Profil fictif · C</span><h3>Budget avec réserve</h3><dl class="example-facts"><dt>Revenu mensuel fictif</dt><dd>12 000 DH</dd><dt>Dépenses prévues</dt><dd>8 500 DH</dd><dt>Versement hypothétique</dt><dd>1 500 DH / mois</dd><dt>Solde non affecté</dt><dd>2 000 DH</dd></dl><p>Le scénario ne tient pas compte des imprévus, frais, impôts ou variations des marchés.</p></article>
+          <article class="example-case">
+            <span class="case-fictional">Profil fictif · 01</span>
+            <h3>Budget prudent</h3>
+            <dl class="example-facts">
+              <dt>Revenu mensuel fictif</dt><dd>8 000 DH</dd>
+              <dt>Dépenses prévues</dt><dd>6 500 DH</dd>
+              <dt>Versement hypothétique</dt><dd>500 DH / mois</dd>
+              <dt>Solde non affecté</dt><dd>1 000 DH</dd>
+            </dl>
+            <p>Le montant laissé disponible n’est pas investi dans cet exemple.</p>
+          </article>
+          <article class="example-case">
+            <span class="case-fictional">Profil fictif · 02</span>
+            <h3>Budget équilibré</h3>
+            <dl class="example-facts">
+              <dt>Revenu mensuel fictif</dt><dd>10 000 DH</dd>
+              <dt>Dépenses prévues</dt><dd>6 000 DH</dd>
+              <dt>Versement hypothétique</dt><dd>1 000 DH / mois</dd>
+              <dt>Solde non affecté</dt><dd>3 000 DH</dd>
+            </dl>
+            <p>Les montants sont des entrées fictives, sans hypothèse de performance.</p>
+          </article>
+          <article class="example-case">
+            <span class="case-fictional">Profil fictif · 03</span>
+            <h3>Budget avec réserve</h3>
+            <dl class="example-facts">
+              <dt>Revenu mensuel fictif</dt><dd>12 000 DH</dd>
+              <dt>Dépenses prévues</dt><dd>8 500 DH</dd>
+              <dt>Versement hypothétique</dt><dd>1 500 DH / mois</dd>
+              <dt>Solde non affecté</dt><dd>2 000 DH</dd>
+            </dl>
+            <p>Le scénario ne tient pas compte des imprévus, frais, impôts ou variations des marchés.</p>
+          </article>
         </div>
         <p class="example-disclaimer">Tous les profils et montants sont fictifs. Ils ne décrivent pas des clients réels et ne constituent pas des recommandations.</p>
       </div>
     </section>
+
     <section class="section investment-simulator" id="simulateur">
       <div class="container">
-        <div class="section-head"><div><p class="eyebrow">Simulateur mensuel</p><h2>Visualisez un scénario mois par mois.</h2></div><p>Indiquez vos revenus, votre budget mensuel et le montant que vous souhaitez investir. Les taux sont des hypothèses saisies par vous, pas des rendements observés ni des prévisions.</p></div>
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Simulateur mensuel</p>
+            <h2>Visualisez un scénario mois par mois.</h2>
+          </div>
+          <p>Indiquez vos revenus, votre budget mensuel et le montant que vous souhaitez investir. Les taux sont des hypothèses saisies par vous, pas des rendements observés ni des prévisions.</p>
+        </div>
         <div class="simulation-layout">
           <form class="simulation-panel" id="investment-form">
-            <h3>Votre budget mensuel</h3>
+            <h3>Paramètres de votre budget mensuel</h3>
             <div class="form-grid">
               <div class="form-field"><label for="monthly-salary">Salaire ou revenu mensuel (<span data-currency-label>DH</span>)</label><input id="monthly-salary" type="number" min="1" step="any" required inputmode="decimal"></div>
-              <div class="form-field"><label for="monthly-budget">Budget mensuel hors investissement (<span data-currency-label>DH</span>)</label><input id="monthly-budget" type="number" min="0" step="any" required inputmode="decimal"></div>
-              <div class="form-field"><label for="monthly-investment">Montant investi chaque mois (<span data-currency-label>DH</span>)</label><input id="monthly-investment" type="number" min="1" step="any" required inputmode="decimal"></div>
+              <div class="form-field"><label for="monthly-budget">Budget hors investissement (<span data-currency-label>DH</span>)</label><input id="monthly-budget" type="number" min="0" step="any" required inputmode="decimal"></div>
+              <div class="form-field"><label for="monthly-investment">Montant investi / mois (<span data-currency-label>DH</span>)</label><input id="monthly-investment" type="number" min="1" step="any" required inputmode="decimal"></div>
               <div class="form-field"><label for="simulation-horizon">Durée de simulation</label><select id="simulation-horizon"><option value="3">3 mois</option><option value="6">6 mois</option><option value="12" selected>12 mois</option><option value="24">24 mois</option></select></div>
               <div class="form-field form-field-wide"><label for="simulation-market">Marché et devise</label><select id="simulation-market"><option value="MAD">Bourse de Casablanca — DH</option><option value="USD">États-Unis — USD</option></select></div>
             </div>
@@ -62,34 +131,93 @@
               <div class="simulation-stock"><label class="simulation-stock-choice" for="stock-msft"><input id="stock-msft" type="checkbox" data-stock value="MSFT"><span><strong>Microsoft</strong><small>États-Unis · MSFT</small></span></label><label class="simulation-rate" for="rate-msft"><span>Taux mensuel hypothétique</span><span class="rate-input-wrap"><input id="rate-msft" type="number" data-stock-rate min="-20" max="20" step="0.1" value="0" aria-label="Hypothèse de taux mensuel pour Microsoft"><span>%</span></span></label></div>
               <div class="simulation-stock"><label class="simulation-stock-choice" for="stock-nvda"><input id="stock-nvda" type="checkbox" data-stock value="NVDA"><span><strong>NVIDIA</strong><small>États-Unis · NVDA</small></span></label><label class="simulation-rate" for="rate-nvda"><span>Taux mensuel hypothétique</span><span class="rate-input-wrap"><input id="rate-nvda" type="number" data-stock-rate min="-20" max="20" step="0.1" value="0" aria-label="Hypothèse de taux mensuel pour NVIDIA"><span>%</span></span></label></div>
             </fieldset>
-            <div class="simulation-actions"><button class="button" type="submit">Calculer le scénario</button><button class="simulation-reset" type="reset">Réinitialiser</button></div>
+            <div class="simulation-actions">
+              <button class="button" type="submit">Calculer le scénario</button>
+              <button class="simulation-reset" type="reset">Réinitialiser</button>
+            </div>
             <p class="simulation-status" id="simulation-status" aria-live="polite">Saisissez vos montants et choisissez au moins une action pour afficher la simulation.</p>
           </form>
+
           <section class="simulation-panel simulation-output" aria-labelledby="simulation-results-title">
-            <h3 id="simulation-results-title">Évolution mensuelle estimée</h3>
+            <h3 id="simulation-results-title">Fiche de synthèse financière</h3>
             <p class="simulation-placeholder" id="simulation-placeholder">Les résultats s’afficheront ici après le calcul.</p>
             <div id="simulation-result" hidden>
-              <p class="simulation-summary">Valeur simulée après <strong id="simulation-month-count">12</strong> mois <strong id="simulation-balance"></strong></p>
-              <p class="simulation-invested">Total versé : <strong id="simulation-total-invested"></strong> · Variation hypothétique : <strong id="simulation-change"></strong></p>
+              <div class="kpi-sheet">
+                <p class="simulation-summary">
+                  <span>Valeur simulée après <strong id="simulation-month-count">12</strong> mois</span>
+                  <strong id="simulation-balance"></strong>
+                </p>
+                <p class="simulation-invested">Total versé : <strong id="simulation-total-invested"></strong><br>Variation hypothétique : <strong id="simulation-change"></strong></p>
+              </div>
               <details class="score-explanation"><summary>Comment le calcul est-il réalisé ?</summary><p>Les taux des actions choisies sont moyennés. Chaque mois, le versement est ajouté puis le taux moyen constant est appliqué à la valeur simulée. La répartition est supposée égale et réajustée chaque mois.</p></details>
-              <div class="table-scroll monthly-table-scroll" role="region" aria-label="Taux et valeurs simulés pour chaque mois" tabindex="0"><table class="monthly-table"><caption>Échelle mensuelle des hypothèses et valeurs simulées</caption><thead><tr><th scope="col">Mois</th><th scope="col">Taux appliqué</th><th scope="col">Cumul investi</th><th scope="col">Valeur simulée</th></tr></thead><tbody id="monthly-results"></tbody></table></div>
+              <div class="table-scroll monthly-table-scroll" role="region" aria-label="Taux et valeurs simulés pour chaque mois" tabindex="0">
+                <table class="monthly-table">
+                  <caption>Détail mensuel des hypothèses et valeurs simulées</caption>
+                  <thead><tr><th scope="col">Mois</th><th scope="col">Taux appliqué</th><th scope="col">Cumul investi</th><th scope="col">Valeur simulée</th></tr></thead>
+                  <tbody id="monthly-results"></tbody>
+                </table>
+              </div>
             </div>
             <p class="disclaimer-small">Simulation pédagogique uniquement : les taux sont saisis par vous et appliqués de façon constante. Le calcul ne tient pas compte des frais, impôts, dividendes ni des variations de change. Il ne constitue pas un conseil financier.</p>
           </section>
         </div>
       </div>
     </section>
-    <section class="end-cta"><div class="container end-cta-inner"><h2>Vous préparez une levée de fonds ?</h2><a class="button" href="contact.html#demande">Découvrir le diagnostic <span class="button-arrow" aria-hidden="true">↗</span></a></div></section>
+
+    <section class="end-cta">
+      <div class="container end-cta-inner">
+        <h2>Vous préparez une levée de fonds ?</h2>
+        <a class="button" href="contact.html#demande">Découvrir le diagnostic <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </section>
   </main>
-  <footer><div class="container footer-inner">
-    <a class="brand" href="index.html">GUEZ CONSULTING</a><nav class="footer-nav" aria-label="Navigation de pied de page"><a href="index.html">Accueil</a><a href="entreprises.html">Entreprises</a><a href="particuliers.html">Particuliers</a><a href="services.html">Services</a><a href="index.html#experience3d">Pont 3D</a><a href="jeu.html">Jeu</a><a href="data-room.html">Data room</a><a href="faq.html">FAQ</a><a href="contact.html#demande">Contact</a></nav><span>© <span id="year"></span> GUEZ CONSULTING</span>
-    <details class="legal-details"><summary>Mentions légales</summary><p>GUEZ CONSULTING est un projet étudiant fictif. Les contenus sont pédagogiques et ne constituent ni une recommandation financière ni une garantie de rendement ou de financement. Responsables : Mohammed Taha GUEZRI. Hébergeur : Vercel. Sources et licences des photos : &lt;auteur et site de chaque photo&gt;.</p></details>
-  </div></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section class="footer-identity" aria-label="À propos de GUEZ CONSULTING">
+        <a class="brand footer-brand" href="index.html">
+          <img class="brand-symbol" src="assets/images/gz-logo.svg" alt="" width="30" height="30">
+          <span>GUEZ CONSULTING</span>
+        </a>
+        <p>Projet étudiant fictif consacré à la préparation de dossiers de levée de fonds. Les outils, tarifs indicatifs et exemples du site sont exclusivement pédagogiques.</p>
+      </section>
+      <div>
+        <h3 class="footer-col-title">Navigation</h3>
+        <nav class="footer-nav" aria-label="Navigation de pied de page">
+          <a href="index.html">Accueil</a>
+          <a href="entreprises.html">Entreprises</a>
+          <a href="particuliers.html">Particuliers</a>
+          <a href="services.html">Services</a>
+          <a href="jeu.html">Jeu</a>
+          <a href="data-room.html">Data room</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html#demande">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-legal-col">
+        <h3 class="footer-col-title">Informations &amp; Ressources</h3>
+        <details class="legal-details">
+          <summary>Mentions légales</summary>
+          <p>GUEZ CONSULTING est un projet étudiant fictif. Le contenu est informatif et ne constitue ni une garantie de financement ni une recommandation personnalisée. Responsable : Mohammed Taha GUEZRI. Hébergeur : Vercel. Les visuels proviennent de ressources libres de droits.</p>
+        </details>
+        <div class="footer-resources">
+          <a href="data-room.html">Checklist data room imprimable</a>
+          <a href="index.html#experience3d">Autodiagnostic Pont 3D</a>
+          <a href="mailto:mohamedtahaguezri@gmail.com">mohamedtahaguezri@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> GUEZ CONSULTING — Projet étudiant fictif</span>
+        <a href="contact.html#demande">Nous contacter</a>
+      </div>
+    </div>
+  </footer>
+
   <button class="faq-assistant-launch" id="faq-assistant-launch" type="button" aria-expanded="false" aria-controls="faq-assistant">Une question ?</button>
   <section class="faq-assistant" id="faq-assistant" role="dialog" aria-modal="false" aria-labelledby="assistant-title" hidden>
     <header class="assistant-header"><h2 id="assistant-title">Assistant GUEZ CONSULTING</h2><button class="assistant-close" type="button" aria-label="Fermer la discussion">×</button></header>
     <div class="assistant-suggestions" aria-label="Questions suggérées"><button type="button" data-question="Quels services proposez-vous ?">Services</button><button type="button" data-question="Quels documents préparer ?">Documents</button><button type="button" data-question="Quels sont les tarifs ?">Tarifs</button><button type="button" data-question="Comment vous contacter ?">Contact</button></div>
-    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions"><p class="assistant-message">Bonjour ! Choisissez une question ou écrivez la vôtre.</p></div>
+    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions"><p class="assistant-message">Bonjour. Choisissez une question ou écrivez la vôtre.</p></div>
     <form class="assistant-form"><label class="skip-link" for="assistant-input">Votre question</label><input id="assistant-input" type="text" placeholder="Écrivez votre question…" autocomplete="off" required><button type="submit">Envoyer</button></form>
   </section>
 </body>

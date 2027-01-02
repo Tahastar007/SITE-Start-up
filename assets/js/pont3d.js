@@ -1,4 +1,4 @@
-// Autodiagnostic 3D : le rendu WebGL est facultatif, les contrôles restent utilisables sans lui.
+﻿// Autodiagnostic 3D : le rendu WebGL est facultatif, les contrôles restent utilisables sans lui.
 const pillarsNames = ["finances", "marche", "equipe", "gouvernance", "strategie"];
 const pillarsLabels = {
   finances: "finances",
@@ -308,3 +308,4 @@ try {
   fallback.hidden = false;
   canvas.setAttribute("aria-label", "La 3D est indisponible ; utilisez les curseurs du diagnostic.");
 }
+
