@@ -1,4 +1,4 @@
-# Note IA
+﻿# Note IA
 
 ## Modèle économique — 5 lignes
 1. Problème : des PME prometteuses peinent à lever des fonds lorsque leur dossier n’est pas prêt.
@@ -19,5 +19,7 @@ Le jeu présente des dossiers fictifs et la data room une checklist locale dont 
 3. « Conserver le pont 3D, le jeu de dossiers fictifs et la checklist data room. »
 
 ## Deux corrections manuelles
-1. Correction 1 :
-2. Correction 2 :
+1. Refonte UI/UX : nouvelle palette de couleurs, polices Google Fonts, rayons, ombres et adaptations responsive pour tablettes et mobiles.
+2. Réorganisation des ressources dans `assets/`, mise à jour des chemins, correction des mentions sur les visuels et ajout de la sauvegarde/réinitialisation de la checklist data room.
+
+

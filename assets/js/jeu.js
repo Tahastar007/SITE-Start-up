@@ -1,4 +1,4 @@
-const dossiers = {
+﻿const dossiers = {
   reemploi: {
     title: "Seconde Trame",
     strengths: [
@@ -114,3 +114,4 @@ caseButtons.forEach((button) => {
     caseDetails.focus();
   });
 });
+

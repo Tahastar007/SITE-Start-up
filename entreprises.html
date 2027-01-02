@@ -3,98 +3,252 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#12343b">
+  <meta name="theme-color" content="#0f2e34">
   <meta name="description" content="Découvrez comment GUEZ CONSULTING aide les PME et startups à préparer un dossier de levée de fonds.">
   <title>Parcours entreprises — GUEZ CONSULTING</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
-  <script src="assistant.js" defer></script>
-  <script src="parcours-entreprises.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/assistant.js" defer></script>
+  <script src="assets/js/parcours-entreprises.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
-  <header class="site-header"><div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="GUEZ CONSULTING, accueil"><img class="brand-symbol" src="gz-logo.svg" alt="" width="34" height="34"><span>GUEZ CONSULTING</span></a>
-    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
-    <nav class="nav" id="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="entreprises.html" aria-current="page">Entreprises</a><a href="particuliers.html">Particuliers</a><a href="services.html">Services</a><a href="index.html#experience3d">Pont 3D</a><a href="jeu.html">Jeu</a><a href="data-room.html">Data room</a><a href="faq.html">FAQ</a><a href="contact.html#demande" class="button">Demander un diagnostic <span class="button-arrow" aria-hidden="true">↗</span></a></nav>
-  </div></header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="GUEZ CONSULTING, accueil"><img class="brand-symbol" src="assets/images/gz-logo.svg" alt="" width="30" height="30"><span>GUEZ CONSULTING</span></a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav class="nav" id="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="entreprises.html" aria-current="page">Entreprises</a>
+        <a href="particuliers.html">Particuliers</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#experience3d">Pont 3D</a>
+        <a href="jeu.html">Jeu</a>
+        <a href="data-room.html">Data room</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html#demande" class="button">Contact</a>
+      </nav>
+    </div>
+  </header>
+
   <main id="main">
     <section class="section pathway-hero">
       <div class="container visual-grid">
-        <div><p class="eyebrow">Parcours entreprises</p><h1>Préparez votre projet avant de le présenter aux investisseurs.</h1><p class="muted-copy">GUEZ CONSULTING aide les dirigeants de PME et les fondateurs de startups à clarifier leur besoin, structurer leurs informations et préparer leurs échanges.</p><div class="hero-actions"><a class="button" href="contact.html#demande">Demander un diagnostic <span class="button-arrow" aria-hidden="true">↗</span></a><a class="text-link" href="data-room.html">Voir la checklist data room →</a></div></div>
-        <img class="visual-image" src="entreprises-reunion.svg" alt="Illustration d’une équipe examinant des documents et un graphique pour préparer un dossier d’entreprise." width="960" height="640" loading="lazy" decoding="async">
+        <div>
+          <p class="eyebrow">Parcours entreprises</p>
+          <h1>Préparez votre projet avant de le présenter aux investisseurs.</h1>
+          <p class="muted-copy">GUEZ CONSULTING aide les dirigeants de PME et les fondateurs de startups à clarifier leur besoin, structurer leurs informations et préparer leurs échanges.</p>
+          <div class="hero-actions">
+            <a class="button" href="contact.html#demande">Demander un diagnostic <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="button button-secondary" href="data-room.html">Checklist data room</a>
+          </div>
+        </div>
+        <figure class="visual-frame">
+          <img class="visual-image" src="assets/images/entreprises-reunion.svg" alt="Illustration d’une équipe examinant des documents et un graphique pour préparer un dossier d’entreprise." width="960" height="640" loading="lazy" decoding="async">
+        </figure>
       </div>
     </section>
+
     <section class="section role-section">
-      <div class="container">
-        <div class="section-head"><div><p class="eyebrow">Le rôle de GUEZ CONSULTING</p><h2>Un appui à la préparation, pas une promesse de financement.</h2></div><p>Nous aidons à rendre le dossier compréhensible et cohérent. Les décisions d’investissement et les conditions de financement relèvent toujours des investisseurs.</p></div>
-        <div class="role-grid">
-          <article><span class="obstacle-number">01</span><h3>Faire le point</h3><p>Identifier les éléments déjà solides, les questions ouvertes et les prochaines priorités de travail.</p></article>
-          <article><span class="obstacle-number">02</span><h3>Donner une structure</h3><p>Relier les chiffres, le marché, l’équipe, la gouvernance et l’usage envisagé des fonds.</p></article>
-          <article><span class="obstacle-number">03</span><h3>Préparer les échanges</h3><p>Clarifier les messages et les profils d’investisseurs à approcher, sans garantir une rencontre ni un financement.</p></article>
+      <div class="container editorial-split">
+        <div class="editorial-aside">
+          <p class="eyebrow">Le rôle de GUEZ CONSULTING</p>
+          <h2>Un appui à la préparation, pas une promesse de financement.</h2>
+          <p>Nous aidons à rendre le dossier compréhensible et cohérent. Les décisions d’investissement et les conditions de financement relèvent toujours des investisseurs.</p>
+        </div>
+        <div class="editorial-list">
+          <article class="editorial-item">
+            <span class="editorial-index">01.</span>
+            <div>
+              <h3>Faire le point</h3>
+              <p>Identifier les éléments déjà solides, les questions ouvertes et les prochaines priorités de travail.</p>
+            </div>
+          </article>
+          <article class="editorial-item">
+            <span class="editorial-index">02.</span>
+            <div>
+              <h3>Donner une structure</h3>
+              <p>Relier les chiffres, le marché, l’équipe, la gouvernance et l’usage envisagé des fonds.</p>
+            </div>
+          </article>
+          <article class="editorial-item">
+            <span class="editorial-index">03.</span>
+            <div>
+              <h3>Préparer les échanges</h3>
+              <p>Clarifier les messages et les profils d’investisseurs à approcher, sans garantir une rencontre ni un financement.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
+
     <section class="section business-model-section">
       <div class="container">
-        <div class="section-head"><div><p class="eyebrow">Parcours en trois étapes</p><h2>Trois étapes pour rendre le dossier plus lisible.</h2></div><p>Choisissez une étape pour découvrir les questions de préparation associées. Cette maquette illustre la démarche ; elle n’évalue pas automatiquement votre entreprise.</p></div>
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Parcours en trois étapes</p>
+            <h2>Trois étapes pour rendre le dossier plus lisible.</h2>
+          </div>
+          <p>Choisissez une étape pour découvrir les questions de préparation associées. Cette maquette illustre la démarche ; elle n’évalue pas automatiquement votre entreprise.</p>
+        </div>
         <div class="business-model-layout">
           <div class="model-scene">
             <div class="model-platform" role="group" aria-label="Étapes de l’accompagnement, sélectionnez une étape">
-              <button class="model-cube is-active" type="button" data-model-stage="diagnostic" aria-pressed="true" aria-label="Étape 1 : diagnostic"><span class="model-cube-face"><span>01</span><strong>Diagnostic</strong></span></button>
-              <button class="model-cube" type="button" data-model-stage="dossier" aria-pressed="false" aria-label="Étape 2 : structuration du dossier"><span class="model-cube-face"><span>02</span><strong>Dossier</strong></span></button>
-              <button class="model-cube" type="button" data-model-stage="echange" aria-pressed="false" aria-label="Étape 3 : préparation des échanges"><span class="model-cube-face"><span>03</span><strong>Échanges</strong></span></button>
+              <button class="model-cube is-active" type="button" data-model-stage="diagnostic" aria-pressed="true" aria-label="Étape 1 : diagnostic"><span class="model-cube-face"><span>01.</span><strong>Diagnostic</strong></span></button>
+              <button class="model-cube" type="button" data-model-stage="dossier" aria-pressed="false" aria-label="Étape 2 : structuration du dossier"><span class="model-cube-face"><span>02.</span><strong>Dossier</strong></span></button>
+              <button class="model-cube" type="button" data-model-stage="echange" aria-pressed="false" aria-label="Étape 3 : préparation des échanges"><span class="model-cube-face"><span>03.</span><strong>Échanges</strong></span></button>
             </div>
             <p class="model-hint">Sélectionnez une étape au clic ou avec les touches Tab et Entrée.</p>
           </div>
           <article class="model-detail" aria-live="polite" aria-atomic="true">
-            <p class="eyebrow" id="model-kicker">Étape 01</p><h3 id="model-title">Diagnostiquer la situation</h3>
+            <p class="eyebrow" id="model-kicker">Étape 01</p>
+            <h3 id="model-title">Diagnostiquer la situation</h3>
             <p id="model-description">Faire le point sur l’activité, le besoin de financement, les informations disponibles et les questions à clarifier.</p>
             <p class="model-question"><strong>À préparer :</strong> une présentation de l’entreprise, les chiffres disponibles et une première estimation de l’usage des fonds.</p>
           </article>
         </div>
       </div>
     </section>
+
     <section class="section company-readiness">
-      <div class="container">
-        <div class="section-head"><div><p class="eyebrow">Informations utiles</p><h2>Les éléments à rassembler progressivement.</h2></div><p>La liste dépend du secteur, du stade de développement et des demandes reçues. Ne partagez pas de documents sensibles avant d’avoir convenu des modalités de confidentialité.</p></div>
+      <div class="container editorial-split">
+        <div class="editorial-aside">
+          <p class="eyebrow">Informations utiles</p>
+          <h2>Les éléments à rassembler progressivement.</h2>
+          <p>La liste dépend du secteur, du stade de développement et des demandes reçues. Ne partagez pas de documents sensibles avant d’avoir convenu des modalités de confidentialité.</p>
+          <div class="hero-actions">
+            <a class="button" href="data-room.html">Checklist data room</a>
+            <a class="text-link" href="jeu.html">Dossiers fictifs <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </div>
         <div class="readiness-grid">
           <article><h3>Finances</h3><p>États financiers disponibles, prévisions, hypothèses et besoin de financement envisagé.</p></article>
           <article><h3>Marché et offre</h3><p>Clients visés, proposition de valeur, éléments de validation et sources utilisées pour décrire le marché.</p></article>
           <article><h3>Équipe et gouvernance</h3><p>Responsabilités, répartition du capital et manière dont les décisions importantes sont prises.</p></article>
           <article><h3>Stratégie et usage des fonds</h3><p>Priorités, étapes attendues et dépenses que le financement envisagé permettrait de couvrir.</p></article>
         </div>
-        <div class="data-room-actions"><a class="button" href="data-room.html">Ouvrir la checklist data room <span class="button-arrow" aria-hidden="true">↗</span></a><a class="text-link" href="jeu.html">S’exercer avec les dossiers fictifs →</a></div>
       </div>
     </section>
+
     <section class="section example-cases">
       <div class="container">
-        <div class="section-head"><div><p class="eyebrow">Exemples pédagogiques</p><h2>À quoi peut ressembler un dossier en préparation ?</h2></div><p>Ces cas sont entièrement fictifs. Ils illustrent une analyse et des pistes de travail, pas des missions réalisées ni des levées obtenues.</p></div>
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Exemples pédagogiques</p>
+            <h2>À quoi peut ressembler un dossier en préparation ?</h2>
+          </div>
+          <p>Ces cas sont entièrement fictifs. Ils illustrent une analyse et des pistes de travail, pas des missions réalisées ni des levées obtenues.</p>
+        </div>
         <div class="example-case-grid">
-          <article class="example-case"><span class="case-fictional">Cas fictif · PME</span><h3>Atlas Réemploi</h3><p>Entreprise imaginaire qui transforme des matériaux récupérés pour le secteur du bâtiment.</p><dl class="example-facts"><dt>Point fort</dt><dd>Offre et clientèle cible présentées clairement.</dd><dt>À approfondir</dt><dd>Hypothèses de marge, capacité de production et besoin de trésorerie.</dd><dt>Piste de travail</dt><dd>Relier les prévisions aux volumes de vente envisagés.</dd></dl></article>
-          <article class="example-case"><span class="case-fictional">Cas fictif · Startup</span><h3>Noria Eau</h3><p>Jeune entreprise imaginaire proposant un outil de suivi de consommation d’eau aux professionnels.</p><dl class="example-facts"><dt>Point fort</dt><dd>Problème client identifié et première offre définie.</dd><dt>À approfondir</dt><dd>Validation commerciale, responsabilités de l’équipe et hypothèses de revenus.</dd><dt>Piste de travail</dt><dd>Documenter les retours clients et clarifier les rôles de gouvernance.</dd></dl></article>
-          <article class="example-case"><span class="case-fictional">Cas fictif · PME</span><h3>Atelier Sillage</h3><p>Structure imaginaire de fabrication de mobilier modulable pour petits espaces professionnels.</p><dl class="example-facts"><dt>Point fort</dt><dd>Positionnement et étapes de développement faciles à expliquer.</dd><dt>À approfondir</dt><dd>Coût de production, stratégie de distribution et utilisation des fonds.</dd><dt>Piste de travail</dt><dd>Construire un scénario financier relié aux priorités opérationnelles.</dd></dl></article>
+          <article class="example-case">
+            <span class="case-fictional">Cas fictif · PME</span>
+            <h3>Atlas Réemploi</h3>
+            <p>Entreprise imaginaire qui transforme des matériaux récupérés pour le secteur du bâtiment.</p>
+            <dl class="example-facts">
+              <dt>Point fort</dt><dd>Offre et clientèle cible présentées clairement.</dd>
+              <dt>À approfondir</dt><dd>Hypothèses de marge, capacité de production et besoin de trésorerie.</dd>
+              <dt>Piste de travail</dt><dd>Relier les prévisions aux volumes de vente envisagés.</dd>
+            </dl>
+          </article>
+          <article class="example-case">
+            <span class="case-fictional">Cas fictif · Startup</span>
+            <h3>Noria Eau</h3>
+            <p>Jeune entreprise imaginaire proposant un outil de suivi de consommation d’eau aux professionnels.</p>
+            <dl class="example-facts">
+              <dt>Point fort</dt><dd>Problème client identifié et première offre définie.</dd>
+              <dt>À approfondir</dt><dd>Validation commerciale, responsabilités de l’équipe et hypothèses de revenus.</dd>
+              <dt>Piste de travail</dt><dd>Documenter les retours clients et clarifier les rôles de gouvernance.</dd>
+            </dl>
+          </article>
+          <article class="example-case">
+            <span class="case-fictional">Cas fictif · PME</span>
+            <h3>Atelier Sillage</h3>
+            <p>Structure imaginaire de fabrication de mobilier modulable pour petits espaces professionnels.</p>
+            <dl class="example-facts">
+              <dt>Point fort</dt><dd>Positionnement et étapes de développement faciles à expliquer.</dd>
+              <dt>À approfondir</dt><dd>Coût de production, stratégie de distribution et utilisation des fonds.</dd>
+              <dt>Piste de travail</dt><dd>Construire un scénario financier relié aux priorités opérationnelles.</dd>
+            </dl>
+          </article>
         </div>
         <p class="example-disclaimer">Les noms, activités et observations sont inventés pour la démonstration. Aucun de ces cas ne représente un client réel ni un résultat obtenu.</p>
       </div>
     </section>
+
     <section class="section reference-section">
       <div class="container reference-inner">
-        <div><p class="eyebrow">Repères publics</p><h2>Une méthode inspirée de ressources de préparation et de gouvernance.</h2></div>
-        <div><p>Les thèmes présentés ici sont des repères généraux : planification financière, choix du financement et gouvernance claire. Ils sont reformulés pour ce projet étudiant et ne constituent ni une procédure universelle ni un conseil professionnel.</p><ul class="reference-links"><li><a href="https://www.bdc.ca/en/articles-tools/money-finance/get-financing" target="_blank" rel="noopener noreferrer">BDC — ressources sur le financement des entreprises ↗</a></li><li><a href="https://www.ifc.org/en/what-we-do/sector-expertise/corporate-governance" target="_blank" rel="noopener noreferrer">IFC — gouvernance d’entreprise et accès au capital ↗</a></li></ul><p class="disclaimer-small">Sources consultées pour les thèmes généraux. GUEZ CONSULTING n’est affiliée à aucun de ces organismes.</p></div>
+        <div>
+          <p class="eyebrow">Repères publics</p>
+          <h2>Une méthode inspirée de ressources de préparation et de gouvernance.</h2>
+        </div>
+        <div>
+          <p>Les thèmes présentés ici sont des repères généraux : planification financière, choix du financement et gouvernance claire. Ils sont reformulés pour ce projet étudiant et ne constituent ni une procédure universelle ni un conseil professionnel.</p>
+          <ul class="reference-links">
+            <li><a href="https://www.bdc.ca/en/articles-tools/money-finance/get-financing" target="_blank" rel="noopener noreferrer"><span>BDC — ressources sur le financement des entreprises</span><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+            <li><a href="https://www.ifc.org/en/what-we-do/sector-expertise/corporate-governance" target="_blank" rel="noopener noreferrer"><span>IFC — gouvernance d’entreprise et accès au capital</span><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          </ul>
+          <p class="disclaimer-small">Sources consultées pour les thèmes généraux. GUEZ CONSULTING n’est affiliée à aucun de ces organismes.</p>
+        </div>
       </div>
     </section>
-    <section class="end-cta"><div class="container end-cta-inner"><h2>Vous souhaitez faire le point sur votre dossier ?</h2><a class="button" href="contact.html#demande">Demander un diagnostic <span class="button-arrow" aria-hidden="true">↗</span></a></div></section>
+
+    <section class="end-cta">
+      <div class="container end-cta-inner">
+        <h2>Vous souhaitez faire le point sur votre dossier ?</h2>
+        <a class="button" href="contact.html#demande">Demander un diagnostic <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </section>
   </main>
-  <footer><div class="container footer-inner">
-    <a class="brand" href="index.html">GUEZ CONSULTING</a><nav class="footer-nav" aria-label="Navigation de pied de page"><a href="index.html">Accueil</a><a href="entreprises.html">Entreprises</a><a href="particuliers.html">Particuliers</a><a href="services.html">Services</a><a href="index.html#experience3d">Pont 3D</a><a href="jeu.html">Jeu</a><a href="data-room.html">Data room</a><a href="faq.html">FAQ</a><a href="contact.html#demande">Contact</a></nav><span>© <span id="year"></span> GUEZ CONSULTING</span>
-    <details class="legal-details"><summary>Mentions légales</summary><p>GUEZ CONSULTING est un projet étudiant fictif de conseil en préparation de dossiers de levée de fonds. Le contenu est informatif et ne constitue ni une garantie de financement ni une recommandation personnalisée. Responsables : Mohammed Taha GUEZRI. Hébergeur : Vercel. Sources et licences des photos : &lt;auteur et site de chaque photo&gt;.</p></details>
-  </div></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section class="footer-identity" aria-label="À propos de GUEZ CONSULTING">
+        <a class="brand footer-brand" href="index.html">
+          <img class="brand-symbol" src="assets/images/gz-logo.svg" alt="" width="30" height="30">
+          <span>GUEZ CONSULTING</span>
+        </a>
+        <p>Projet étudiant fictif consacré à la préparation de dossiers de levée de fonds. Les outils, tarifs indicatifs et exemples du site sont exclusivement pédagogiques.</p>
+      </section>
+      <div>
+        <h3 class="footer-col-title">Navigation</h3>
+        <nav class="footer-nav" aria-label="Navigation de pied de page">
+          <a href="index.html">Accueil</a>
+          <a href="entreprises.html">Entreprises</a>
+          <a href="particuliers.html">Particuliers</a>
+          <a href="services.html">Services</a>
+          <a href="jeu.html">Jeu</a>
+          <a href="data-room.html">Data room</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html#demande">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-legal-col">
+        <h3 class="footer-col-title">Informations &amp; Ressources</h3>
+        <details class="legal-details">
+          <summary>Mentions légales</summary>
+          <p>GUEZ CONSULTING est un projet étudiant fictif. Le contenu est informatif et ne constitue ni une garantie de financement ni une recommandation personnalisée. Responsable : Mohammed Taha GUEZRI. Hébergeur : Vercel. Les visuels proviennent de ressources libres de droits.</p>
+        </details>
+        <div class="footer-resources">
+          <a href="data-room.html">Checklist data room imprimable</a>
+          <a href="index.html#experience3d">Autodiagnostic Pont 3D</a>
+          <a href="mailto:mohamedtahaguezri@gmail.com">mohamedtahaguezri@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> GUEZ CONSULTING — Projet étudiant fictif</span>
+        <a href="contact.html#demande">Nous contacter</a>
+      </div>
+    </div>
+  </footer>
+
   <button class="faq-assistant-launch" id="faq-assistant-launch" type="button" aria-expanded="false" aria-controls="faq-assistant">Une question ?</button>
   <section class="faq-assistant" id="faq-assistant" role="dialog" aria-modal="false" aria-labelledby="assistant-title" hidden>
     <header class="assistant-header"><h2 id="assistant-title">Assistant GUEZ CONSULTING</h2><button class="assistant-close" type="button" aria-label="Fermer la discussion">×</button></header>
     <div class="assistant-suggestions" aria-label="Questions suggérées"><button type="button" data-question="Quels services proposez-vous ?">Services</button><button type="button" data-question="Quels documents préparer ?">Documents</button><button type="button" data-question="Quels sont les tarifs ?">Tarifs</button><button type="button" data-question="Comment vous contacter ?">Contact</button></div>
-    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions"><p class="assistant-message">Bonjour ! Choisissez une question ou écrivez la vôtre.</p></div>
+    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions"><p class="assistant-message">Bonjour. Choisissez une question ou écrivez la vôtre.</p></div>
     <form class="assistant-form"><label class="skip-link" for="assistant-input">Votre question</label><input id="assistant-input" type="text" placeholder="Écrivez votre question…" autocomplete="off" required><button type="submit">Envoyer</button></form>
   </section>
 </body>

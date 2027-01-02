@@ -3,21 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#12343b">
+  <meta name="theme-color" content="#0f2e34">
   <meta name="description" content="Préparez votre data room de levée de fonds avec une liste de documents à cocher et une jauge de progression.">
   <title>Checklist data room — GUEZ CONSULTING</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
-  <script src="assistant.js" defer></script>
-  <script src="data-room.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/assistant.js" defer></script>
+  <script src="assets/js/data-room.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
-  <header class="site-header"><div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="GUEZ CONSULTING, accueil"><img class="brand-symbol" src="gz-logo.svg" alt="" width="34" height="34"><span>GUEZ CONSULTING</span></a>
-    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
-    <nav class="nav" id="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="entreprises.html">Entreprises</a><a href="particuliers.html">Particuliers</a><a href="services.html">Services</a><a href="index.html#experience3d">Pont 3D</a><a href="jeu.html">Jeu</a><a href="data-room.html" aria-current="page">Data room</a><a href="faq.html">FAQ</a><a href="contact.html#demande" class="button">Demander un diagnostic <span class="button-arrow" aria-hidden="true">↗</span></a></nav>
-  </div></header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="GUEZ CONSULTING, accueil"><img class="brand-symbol" src="assets/images/gz-logo.svg" alt="" width="30" height="30"><span>GUEZ CONSULTING</span></a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav class="nav" id="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="entreprises.html">Entreprises</a>
+        <a href="particuliers.html">Particuliers</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#experience3d">Pont 3D</a>
+        <a href="jeu.html">Jeu</a>
+        <a href="data-room.html" aria-current="page">Data room</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html#demande" class="button">Contact</a>
+      </nav>
+    </div>
+  </header>
+
   <main id="main">
     <section class="section data-room-intro">
       <div class="container visual-grid">
@@ -26,37 +42,40 @@
           <h1>Votre liste de préparation à la levée.</h1>
           <p class="muted-copy">Cochez les éléments déjà prêts pour suivre votre progression. Cette liste est indicative : les documents utiles varient selon l’entreprise, son stade de développement et les demandes des investisseurs.</p>
         </div>
-        <img class="visual-image" src="data-room-documents.jpg" alt="Personne examinant et annotant des documents professionnels, en lien avec la préparation d’une data room." width="960" height="720" loading="lazy" decoding="async">
+        <figure class="visual-frame">
+          <img class="visual-image" src="assets/images/data-room-documents.jpg" alt="Personne examinant et annotant des documents professionnels, en lien avec la préparation d’une data room." width="960" height="720" loading="lazy" decoding="async">
+        </figure>
       </div>
     </section>
+
     <section class="section">
       <div class="container">
         <div class="data-room-progress">
           <label for="document-progress">Avancement de la préparation</label>
           <output id="progress-output" for="document-progress" aria-live="polite">0 document coché</output>
-          <progress id="document-progress" max="1" value="0">0%</progress>
+          <progress id="document-progress" max="12" value="0">0%</progress>
         </div>
         <div class="data-room-list">
           <fieldset class="data-room-group">
-            <legend>Entreprise et gouvernance</legend>
+            <legend>01. Entreprise et gouvernance</legend>
             <label class="check-row"><input type="checkbox" data-document><span>Statuts à jour<small>Version actuelle et éventuels changements en cours.</small></span></label>
             <label class="check-row"><input type="checkbox" data-document><span>Répartition du capital<small>Actionnaires, parts détenues et instruments en circulation, le cas échéant.</small></span></label>
             <label class="check-row"><input type="checkbox" data-document><span>Décisions et organigramme<small>Décisions importantes et rôles clés dans l’entreprise.</small></span></label>
           </fieldset>
           <fieldset class="data-room-group">
-            <legend>Finances et besoins</legend>
+            <legend>02. Finances et besoins</legend>
             <label class="check-row"><input type="checkbox" data-document><span>États financiers disponibles<small>Comptes annuels et situation comptable récente, si disponibles.</small></span></label>
             <label class="check-row"><input type="checkbox" data-document><span>Prévisions financières<small>Hypothèses explicites, principaux coûts et scénarios.</small></span></label>
             <label class="check-row"><input type="checkbox" data-document><span>Besoin de financement et utilisation prévue<small>Montant recherché à préciser et affectation envisagée des fonds.</small></span></label>
           </fieldset>
           <fieldset class="data-room-group">
-            <legend>Offre et marché</legend>
+            <legend>03. Offre et marché</legend>
             <label class="check-row"><input type="checkbox" data-document><span>Présentation de l’offre<small>Problème traité, clients visés et proposition de valeur.</small></span></label>
             <label class="check-row"><input type="checkbox" data-document><span>Éléments d’analyse du marché<small>Sources, segments ciblés et concurrence identifiée.</small></span></label>
             <label class="check-row"><input type="checkbox" data-document><span>Éléments de validation commerciale<small>Retours clients, contrats ou tests, selon ce qui existe.</small></span></label>
           </fieldset>
           <fieldset class="data-room-group">
-            <legend>Équipe et cadre juridique</legend>
+            <legend>04. Équipe et cadre juridique</legend>
             <label class="check-row"><input type="checkbox" data-document><span>Présentation de l’équipe<small>Parcours, responsabilités et besoins de recrutement.</small></span></label>
             <label class="check-row"><input type="checkbox" data-document><span>Contrats et engagements importants<small>Contrats commerciaux, baux ou autres engagements pertinents.</small></span></label>
             <label class="check-row"><input type="checkbox" data-document><span>Propriété intellectuelle et autorisations<small>Éléments pertinents pour l’activité, le cas échéant.</small></span></label>
@@ -64,23 +83,66 @@
         </div>
         <div class="data-room-actions">
           <button class="button print-button" id="print-checklist" type="button">Imprimer la checklist</button>
-          <span class="muted-copy">La progression n’est pas enregistrée : elle reste dans cette page.</span>
+          <button class="button checklist-reset" id="reset-checklist" type="button">Réinitialiser les cases</button>
+          <span class="muted-copy">La progression est enregistrée localement sur cet appareil.</span>
         </div>
       </div>
     </section>
+
     <section class="end-cta">
-      <div class="container end-cta-inner"><h2>Besoin d’un regard sur votre préparation ?</h2><a class="button" href="contact.html#demande">Demander un diagnostic <span class="button-arrow" aria-hidden="true">↗</span></a></div>
+      <div class="container end-cta-inner">
+        <h2>Besoin d’un regard sur votre préparation ?</h2>
+        <a class="button" href="contact.html#demande">Demander un diagnostic <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
     </section>
   </main>
-  <footer><div class="container footer-inner">
-    <a class="brand" href="index.html">GUEZ CONSULTING</a><nav class="footer-nav" aria-label="Navigation de pied de page"><a href="index.html">Accueil</a><a href="entreprises.html">Entreprises</a><a href="particuliers.html">Particuliers</a><a href="services.html">Services</a><a href="index.html#experience3d">Pont 3D</a><a href="jeu.html">Jeu</a><a href="data-room.html">Data room</a><a href="faq.html">FAQ</a><a href="contact.html#demande">Contact</a></nav><span>© <span id="year"></span> GUEZ CONSULTING</span>
-    <details class="legal-details"><summary>Mentions légales</summary><p>GUEZ CONSULTING est un projet étudiant fictif de conseil en préparation de dossiers de levée de fonds. Le contenu est informatif et ne constitue ni une garantie de financement ni une recommandation personnalisée. Responsables : Mohammed Taha GUEZRI. Hébergeur : Vercel. Sources et licences des photos : &lt;auteur et site de chaque photo&gt;.</p></details>
-  </div></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section class="footer-identity" aria-label="À propos de GUEZ CONSULTING">
+        <a class="brand footer-brand" href="index.html">
+          <img class="brand-symbol" src="assets/images/gz-logo.svg" alt="" width="30" height="30">
+          <span>GUEZ CONSULTING</span>
+        </a>
+        <p>Projet étudiant fictif consacré à la préparation de dossiers de levée de fonds. Les outils, tarifs indicatifs et exemples du site sont exclusivement pédagogiques.</p>
+      </section>
+      <div>
+        <h3 class="footer-col-title">Navigation</h3>
+        <nav class="footer-nav" aria-label="Navigation de pied de page">
+          <a href="index.html">Accueil</a>
+          <a href="entreprises.html">Entreprises</a>
+          <a href="particuliers.html">Particuliers</a>
+          <a href="services.html">Services</a>
+          <a href="jeu.html">Jeu</a>
+          <a href="data-room.html">Data room</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html#demande">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-legal-col">
+        <h3 class="footer-col-title">Informations &amp; Ressources</h3>
+        <details class="legal-details">
+          <summary>Mentions légales</summary>
+          <p>GUEZ CONSULTING est un projet étudiant fictif. Le contenu est informatif et ne constitue ni une garantie de financement ni une recommandation personnalisée. Responsable : Mohammed Taha GUEZRI. Hébergeur : Vercel. Les visuels proviennent de ressources libres de droits.</p>
+        </details>
+        <div class="footer-resources">
+          <a href="data-room.html">Checklist data room imprimable</a>
+          <a href="index.html#experience3d">Autodiagnostic Pont 3D</a>
+          <a href="mailto:mohamedtahaguezri@gmail.com">mohamedtahaguezri@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> GUEZ CONSULTING — Projet étudiant fictif</span>
+        <a href="contact.html#demande">Nous contacter</a>
+      </div>
+    </div>
+  </footer>
+
   <button class="faq-assistant-launch" id="faq-assistant-launch" type="button" aria-expanded="false" aria-controls="faq-assistant">Une question ?</button>
   <section class="faq-assistant" id="faq-assistant" role="dialog" aria-modal="false" aria-labelledby="assistant-title" hidden>
     <header class="assistant-header"><h2 id="assistant-title">Assistant GUEZ CONSULTING</h2><button class="assistant-close" type="button" aria-label="Fermer la discussion">×</button></header>
     <div class="assistant-suggestions" aria-label="Questions suggérées"><button type="button" data-question="Quels services proposez-vous ?">Services</button><button type="button" data-question="Quels documents préparer ?">Documents</button><button type="button" data-question="Quels sont les tarifs ?">Tarifs</button><button type="button" data-question="Comment vous contacter ?">Contact</button></div>
-    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions"><p class="assistant-message">Bonjour ! Choisissez une question ou écrivez la vôtre.</p></div>
+    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions"><p class="assistant-message">Bonjour. Choisissez une question ou écrivez la vôtre.</p></div>
     <form class="assistant-form"><label class="skip-link" for="assistant-input">Votre question</label><input id="assistant-input" type="text" placeholder="Écrivez votre question…" autocomplete="off" required><button type="submit">Envoyer</button></form>
   </section>
 </body>

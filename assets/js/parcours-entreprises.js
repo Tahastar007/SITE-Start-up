@@ -1,4 +1,4 @@
-const modelStages = {
+﻿const modelStages = {
   diagnostic: {
     kicker: "Étape 01",
     title: "Diagnostiquer la situation",
@@ -42,3 +42,4 @@ if (modelButtons.length) {
     });
   });
 }
+

@@ -1,4 +1,4 @@
-// Base de réponses FAQ et assistant local. Les recherches ne quittent pas le navigateur.
+﻿// Base de réponses FAQ et assistant local. Les recherches ne quittent pas le navigateur.
 const assistantFaq = [
   {
     question: "Quels services propose GUEZ CONSULTING ?",
@@ -146,3 +146,4 @@ if (assistantPanel && assistantTrigger) {
     if (button) answer(button.dataset.question);
   });
 }
+
